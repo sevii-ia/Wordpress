@@ -7,7 +7,7 @@ sudo apt install -y mariadb-server
 sudo systemctl start mariadb && sudo systemctl enable mariadb
 
 sudo mysql -u root <<MYSQL_SCRIPT
-CREATE USER 'wordpress'@'localhost' IDENTIFIED BY 'Vvss0823';
+CREATE USER 'wordpress'@'localhost' IDENTIFIED BY 'YOUR_DATABASE_PASSWORD';
 CREATE DATABASE wordpress;
 GRANT ALL PRIVILEGES ON wordpress.* TO 'wordpress'@'localhost';
 FLUSH PRIVILEGES;
